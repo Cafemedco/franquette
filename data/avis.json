@@ -2,9 +2,15 @@
   "source": "Uniiti",
   "source_url": "https://uniiti.com/shop/franquette",
   "note_moyenne": 4.9,
-  "nombre_avis": 1207,
-  "mis_a_jour": "2026-11-16T22:15:43Z",
+  "nombre_avis": 1208,
+  "mis_a_jour": "2026-12-06T03:59:56Z",
   "avis": [
+    {
+      "note": 5,
+      "texte": "Angenehme Athmosphäre",
+      "auteur": "Michael S.",
+      "date": "2026-12-05"
+    },
     {
       "note": 5,
       "texte": "Accueil super par Philippe. Très bien mangé. Convivial",
@@ -88,12 +94,6 @@
       "texte": "Très bon restaurant",
       "auteur": "Orlane P.",
       "date": "2026-09-09"
-    },
-    {
-      "note": 5,
-      "texte": "Super accueil, super cadre et excellente nourriture",
-      "auteur": "Marie P.",
-      "date": "2026-06-27"
     }
   ]
 }
