@@ -2,9 +2,15 @@
   "source": "Uniiti",
   "source_url": "https://uniiti.com/shop/franquette",
   "note_moyenne": 4.9,
-  "nombre_avis": 1209,
-  "mis_a_jour": "2026-12-13T01:15:45Z",
+  "nombre_avis": 1210,
+  "mis_a_jour": "2026-12-17T20:37:09Z",
   "avis": [
+    {
+      "note": 5,
+      "texte": "patron tres sympathique et excellente carte des vins",
+      "auteur": "Raphaël G.",
+      "date": "2026-12-17"
+    },
     {
       "note": 5,
       "texte": "Great food, lovely service and - very noisy - ambience.",
@@ -88,12 +94,6 @@
       "texte": "Saveurs et originalité !",
       "auteur": "Stéphanie L.",
       "date": "2026-09-12"
-    },
-    {
-      "note": 5,
-      "texte": "Good range of dishes with excellent quality. Topped off by the charming urbane host Phillipe who makes everyone feel welcome and included.",
-      "auteur": "Mary L.",
-      "date": "2026-09-09"
     }
   ]
 }
